@@ -69,7 +69,7 @@ public class TaskComponent implements CommandLineRunner {
                 case "update" -> updateTask(getArgumentId(instruction), getArgument(instruction));
                 case "remove" -> removeTask(getArgumentId(instruction));
                 case "mark" -> markStatus(getArgumentId(instruction), getArgumentStatus(instruction));
-                case "exit" -> running = false; // El bucle termina y el programa sale
+                case "exit" -> running = false; 
                 default -> {
                     System.err.println(" ERROR: Command '" + command + "' not recognized.");
                 }
