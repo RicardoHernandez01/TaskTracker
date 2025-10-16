@@ -8,7 +8,6 @@ import java.time.LocalDate;
 public class Task {
     private int id;
     private String description;
-   // private TaskStatus taskStatus;
     private String status;
     private String createdAt;
     private String updateAt;

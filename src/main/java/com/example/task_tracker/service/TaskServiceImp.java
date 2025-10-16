@@ -9,6 +9,7 @@ import org.springframework.stereotype.Service;
 import java.io.File;
 import java.io.IOException;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
@@ -102,9 +103,10 @@ public class TaskServiceImp implements TaskService {
      * method to get current date
      * @return current date
      */
-    private LocalDate getDateNow(){
-        return LocalDate.now();
+    private LocalDateTime getDateNow(){
+        return LocalDateTime.now();
     }
+
 
     /**
      * method to get the task list
@@ -139,8 +141,6 @@ public class TaskServiceImp implements TaskService {
         taskList.add(addData(task));
         return writeFile(taskList);
     }
-
-    // Archivo: TaskServiceImp.java
 
     @Override
     public boolean updateTask(Integer id, Task task) {
